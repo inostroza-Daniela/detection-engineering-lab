@@ -30,7 +30,7 @@ pip install -e ".[dev]"
 
 detectionlab validate                       # 16 reglas cargadas, todas válidas
 detectionlab run samples --solo-disparos    # evalúa 400 eventos de muestra
-pytest                                      # 152 tests
+pytest                                      # 160 tests
 ```
 
 Con [uv](https://docs.astral.sh/uv/): `uv venv && uv pip install -e ".[dev]"`, el resto es igual.
@@ -123,7 +123,7 @@ La suite (`pytest --cov`, cobertura mínima 90 %) incluye:
 
 - **Solo Linux.** Windows/Sysmon es la siguiente ampliación: el motor ya soporta cualquier `logsource` que se registre en `fuentes.py`, y los tests por regla no cambian.
 - Los drop-ins de systemd (`*.service.d/`) y el barrido de hosts (un puerto, muchos destinos) están anotados en las fichas como ampliaciones directas.
-- Las muestras son sintéticas, generadas con semilla fija. El siguiente repo del portafolio (`incident-response-lab`, en preparación) va a ejecutar estos ataques en un laboratorio Docker con Wazuh; sus alertas reales entrarían como un conjunto aparte (`samples/reales/`, fuera del generador) para no romper la reproducibilidad de las sintéticas.
+- Las muestras son sintéticas, generadas con semilla fija. El repo complementario [`incident-response-lab`](https://github.com/inostroza-Daniela/incident-response-lab) simula estos patrones en un laboratorio Docker con Wazuh; sus alertas entrarían como un conjunto aparte (`samples/reales/`, fuera del generador) para no romper la reproducibilidad de las sintéticas.
 - El catálogo ATT&CK va embebido (`attack.py`) para que todo corra sin red; incluye solo las técnicas que usan las reglas.
 
 ## Autora y licencias
