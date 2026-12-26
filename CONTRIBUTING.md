@@ -22,7 +22,7 @@ pre-commit install
 ruff check . && ruff format --check . && mypy && pytest --cov
 ```
 
-El CI corre lo mismo en Ubuntu, macOS (arm64) y Windows con Python 3.11 y 3.12. Nada en el repo debe depender del sistema operativo: rutas con `pathlib`, archivos abiertos con `encoding="utf-8"`, sin binarios externos.
+El CI corre lo mismo en Ubuntu, macOS (Intel) y Windows con Python 3.11 y 3.12. Nada en el repo debe depender del sistema operativo: rutas con `pathlib`, archivos abiertos con `encoding="utf-8"`, sin binarios externos.
 
 ## Convenciones
 

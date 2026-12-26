@@ -117,7 +117,7 @@ La suite (`pytest --cov`, cobertura mínima 90 %) incluye:
 
 ## Calidad
 
-`ruff` (lint y formato), `mypy --strict`, `pre-commit` y `pytest-cov`, todo configurado en `pyproject.toml`. El CI corre lint y tipos, y luego la suite en una matriz Ubuntu × macOS (arm64) × Windows con Python 3.11 y 3.12.
+`ruff` (lint y formato), `mypy --strict`, `pre-commit` y `pytest-cov`, todo configurado en `pyproject.toml`. El CI corre lint y tipos, y luego la suite en una matriz Ubuntu × macOS (Intel) × Windows con Python 3.11 y 3.12.
 
 ## Límites y ampliaciones
 
